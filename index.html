@@ -1,81 +1,50 @@
-<!DOCTYPE html(lang='en')>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="utf-8"/>
-  <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
-  <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <link rel='stylesheet' type='text/css' href='./index.css' />
-  <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css' />
-  <link rel='stylesheet' href='./font-awesome/css/font-awesome.min.css'>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Russ Du Brock</title>
+  <meta name="description" content="Russ Du Brock: software engineer in observability, and a member of the band Clay Products.">
+  <style>
+    :root { --bg:#fbfaf7; --fg:#1d1d1b; --muted:#6b6a64; --accent:#b4532a; --rule:#e4e1d9; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#161513; --fg:#ece9e2; --muted:#9a978e; --accent:#e08a5f; --rule:#2c2a26; }
+    }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg);
+      font:18px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+    main { max-width:36rem; margin:0 auto; padding:4rem 1rem; }
+    h1 { font-size:2.2rem; line-height:1.15; margin:0 0 .25rem; }
+    .tag { color:var(--muted); margin:0 0 3rem; }
+    section { padding-top:1.5rem; border-top:1px solid var(--rule); margin-top:2rem; }
+    h2 { font-size:.8rem; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:0 0 .75rem; }
+    p { margin:0 0 1rem; }
+    a { color:var(--accent); text-underline-offset:3px; }
+    a:hover { text-decoration-thickness:2px; }
+    ul { list-style:none; padding:0; margin:0; display:flex; gap:1.25rem; flex-wrap:wrap; }
+  </style>
 </head>
 <body>
-  <div class="container-fluid">
-    <div class="header">
-      <h1>My name is Russ.
-        <br/>
-        <span>I&apos;m a developer</span>
-        <br/><br/><br/>
-        <i class="fa fa-angle-down"></i>
-      </h1>
-    </div>
-    <div class="content-container">
-      <div id="project-row" class="row">
-        <h1 class="text-center">Side Projects</h1>
-        <hr/>
-        <div class="row text-center">
-          <h2>Treksmith</h2>
-          <img src="./images/treksmith-compressed.png" class="img-thumbnail center-block"/>
-          <br/>
-          <p class="lead">
-            Treksmith allows users to build, save, and share custom routes created on a simple and intuitive interface. I worked with a team of 4 over the course of a month to create Treksmith. We used a MEAN stack (Mongo, Express, Angular, Node).
-          </p>
-          <a href="http://www.treksmith.com" class="btn btn-danger center-text">
-            <p> View site</p>
-          </a>
-          <a href="https://github.com/wbeck32/road-warrior" class="btn btn-warning center-text">
-            <p>Github repo</p>
-          </a>
-        </div>
-      </div>
-      <div id="tools-row" class="row">
-        <h1 id="tools">The Tools I&apos;ve Been Using</h1>
-        <div id="tools-images" class="row row-eq-height">
-          <div class="col-md-4 col-sm-4 pull-middle"><img src="./images/2000px-Node.js_logo.svg.png" class="node-logo"/></div>
-          <div class="col-md-4 col-sm-4 pull-middle"><img src="./images/html-css-js.png" class="html-logo"/></div>
-          <div class="col-md-4 col-sm-4 pull-middle"><img src="./images/angular-js.jpg" class="angular-logo"/></div>
-        </div>
-        <div id="tools-images" class="row row-eq-height">
-          <div class="col-md-3 col-sm-3 pull-middle"><img src="./images/react.png" class="node-logo"/></div>
-          <div class="col-md-3 col-sm-3 pull-middle"><img src="./images/redux.png" class="html-logo"/></div>
-          <div class="col-md-3 col-sm-3 pull-middle"><img src="./images/swift.jpeg" class="angular-logo"/></div>
-          <div class="col-md-3 col-sm-3 pull-middle"><img src="./images/ionic.png" class="angular-logo"/></div>
-        </div>
-      </div>
-      <div id="contact-row" class="row">
-        <div class="col-md-4 col-sm-4 contact-photo">
-          <img src="./images/russphoto.jpg"/>
-        </div>
-        <div class="col-md-8 col-sm-8">
-          <h1>Contact Me</h1>
-          <hr/>
-          <div class="row contact-body">
-            <h2>Drop me a line! I&apos;m always up to talk about anything related to web development, surfing, or hacking away at a guitar. Send me an email, or find me on GitHub and LinkedIn below</h2>
-          </div>
-          <div class="row">
-            <div class="links">
-              <a href="mailto:hello@russdubrock.com">
-                <i class="fa fa-envelope-square fa-5x"></i>
-              </a>
-              <a href="https://github.com/rdubrock">
-                <i class="fa fa-github fa-5x"></i>
-              </a>
-              <a href="https://www.linkedin.com/pub/russell-dubrock/2b/354/140?domainCountryName=&amp;csrfToken=ajax%3A8927584651664613921">
-                <i class="fa fa-linkedin-square fa-5x"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <script src="./index.js"></script>
+<main>
+  <h1>Russ Du Brock</h1>
+  <p class="tag">Software engineer. Musician.</p>
+
+  <section>
+    <h2>Work</h2>
+    <p>I'm a software engineer who has spent the last decadeish working in observability, primarily at Grafana.</p>
+    <ul>
+      <li><a href="https://github.com/rdubrock">GitHub</a></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Music</h2>
+    <p>I play in <strong>Clay Products</strong>. You can find us on all the streaming services.</p>
+    <ul>
+      <li><a href="https://open.spotify.com/artist/4rO5kshWqTbrnU1pMtD17c">Spotify</a></li>
+      <li><a href="https://music.apple.com/us/artist/clay-products/1619837150">Apple Music</a></li>
+    </ul>
+  </section>
+</main>
 </body>
+</html>
